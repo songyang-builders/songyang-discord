@@ -2,7 +2,7 @@
 
 contest-radar(디스코드 공모전 알림 봇)의 작업 기록이다. 새로 이어서 작업할 때 여기부터 읽는다.
 
-- 저장소 브랜치: `feat/contest-radar` → [PR #1](https://github.com/jomin4/p-songyang-discord/pull/1) (열림, 미병합)
+- 저장소 브랜치: `feat/contest-radar` → [PR #1](https://github.com/songyang-builders/songyang-discord/pull/1) (열림, 미병합)
 - 서버: Songyang-Enginner, 봇 `contest-radar#3268`
 - 마지막 갱신: 2026-12-14 (마지막 코드 커밋 `b91fef7`, 2026-12-08)
 
